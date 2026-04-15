@@ -1,0 +1,4 @@
+/vendor/node.modules/config/db.php
+.env
+.vscode
+.Thumbs.db
